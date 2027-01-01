@@ -34,4 +34,4 @@ Gestionnaire de tâches intelligent développé en **Python** et **Streamlit**, 
 - `web_app.py` : Interface web Streamlit et assistant de découpage IA.
 - `app.py` : Version en ligne de commande (CLI).
 - `tasks.json` : Fichier de stockage des tâches.
--
+-https://taskflow-ai-u6ajfm4itcvm8qbx4enwbw.streamlit.app/
