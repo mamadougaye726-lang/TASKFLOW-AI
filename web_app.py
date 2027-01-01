@@ -71,7 +71,7 @@ with st.form("ajout_tache", clear_on_submit=True):
     with col1:
         priority = st.selectbox(
             "Priorité",
-(3, 2, 1),            format_func=lambda p: {3: "Haute (P3)", 2: "Moyenne (P2)", 1: "Basse (P1)"}[p],
+(3, 2, 1),format_func=lambda p: {3: "Haute (P3)", 2: "Moyenne (P2)", 1: "Basse (P1)"}[p],
         )
     with col2:
         due_date = st.text_input("Date limite (AAAA-MM-JJ)", placeholder="2026-12-30")
@@ -105,7 +105,7 @@ else:
     for idx in sorted_indices:
         task = tasks[idx]
         c1, c2, c3 = st.columns([0.1, 0.75, 0.15])
-        checked = c1.checkbox("", value=task.get("done", False), key=f"done_{idx}")
+        checked = c1.checkbox("Terminée", value=task.get("done", False), key=f"done_{idx}")
         if checked != task.get("done", False):
             tasks[idx]["done"] = checked
             save_tasks(tasks)

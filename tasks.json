@@ -28,5 +28,29 @@
     "priority": 3,
     "due_date": null,
     "done": false
+  },
+  {
+    "title": "Rassembler les cours et fiches pour : Réviser mon cours Python",
+    "priority": 3,
+    "due_date": null,
+    "done": false
+  },
+  {
+    "title": "Faire un résumé des points clés (Réviser mon cours Python)",
+    "priority": 3,
+    "due_date": null,
+    "done": false
+  },
+  {
+    "title": "S'entraîner avec des exercices pratiques (Réviser mon cours Python)",
+    "priority": 2,
+    "due_date": null,
+    "done": false
+  },
+  {
+    "title": "Relire les erreurs et points difficiles (Réviser mon cours Python)",
+    "priority": 2,
+    "due_date": null,
+    "done": true
   }
 ]
